@@ -48,7 +48,8 @@ LIQ_DAYS = 50                                             # days used to rank li
 HISTORY = os.getenv("HISTORY", "20y")                     # Yahoo history to download
 CHUNK = int(os.getenv("CHUNK", "50"))                     # tickers per Yahoo request
 MARKET_CLOSE = dt.time(16, 0)                             # candle counts as closed after this (IST)
-STALE_DAYS = 10                                           # drop stocks with no recent data
+STALE_DAYS = 3                                            # drop stocks whose last bar is older than this vs newest
+ADJUST = os.getenv("ADJUST", "1") == "1"                  # 1 = dividend-adjusted prices (Yahoo default), 0 = split-adjusted only
 
 NSE_URLS = [
     "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
@@ -336,13 +337,13 @@ def load_symbols():
     sys.exit("Could not get the NSE symbol list. Put a universe.csv (column SYMBOL) next to scanner.py.")
 
 
-def download_chunk(symbols):
+def download_chunk(symbols, adjust=None):
     import yfinance as yf
     tickers = [s + ".NS" for s in symbols]
     for attempt in range(3):
         try:
-            data = yf.download(tickers, period=HISTORY, interval="1d", auto_adjust=True,
-                               group_by="ticker", progress=False, threads=True, timeout=60)
+            data = yf.download(tickers, period=HISTORY, interval="1d",
+                               auto_adjust=ADJUST if adjust is None else adjust, group_by="ticker", progress=False, threads=True, timeout=60)
             if data is not None and len(data):
                 break
         except Exception as e:                       # noqa: BLE001
@@ -410,7 +411,7 @@ a{color:var(--acc);text-decoration:none}.D{color:var(--g);font-weight:600}.S{col
 <p class="mut">Win rate = first retest of each zone reaches the target (R multiple) before the stop, measured on the same stocks and timeframe. It is a historical check, not a forecast. Not investment advice.</p>
 <script>
 const D=__DATA__;
-const cols=[["symbol","Symbol"],["tf","TF"],["type","Type"],["status","Status"],["low","Zone low"],["high","Zone high"],["dist","Away %"],["price","Price"],["score","Score"],["tested","Fresh?"],["zone_date","Zone date"]];
+const cols=[["symbol","Symbol"],["tf","TF"],["type","Type"],["status","Status"],["low","Zone low"],["high","Zone high"],["dist","Away %"],["price","Price"],["price_date","Price date"],["score","Score"],["tested","Fresh?"],["zone_date","Zone date"]];
 const TFN={D:"Daily",W:"Weekly",M:"Monthly",Q:"Quarterly"};
 let sk="status",sd=1;const $=i=>document.getElementById(i);
 $("meta").textContent="Data as of "+D.price_date+" · scanned "+D.universe+" stocks · generated "+D.generated;
@@ -423,7 +424,7 @@ r.sort((a,b)=>{let A=a[sk],B=b[sk];if(sk=="status"){A=rank[A];B=rank[B];if(A==B)
 $("cnt").textContent=r.length+" rows";const tb=$("tb");tb.innerHTML="";
 r.forEach(x=>{const tr=document.createElement("tr");
 const a=document.createElement("a");a.href=x.link;a.target="_blank";a.rel="noopener";a.textContent=x.symbol;
-const cells=[a,TFN[x.tf],x.type,null,x.low,x.high,x.dist,x.price,x.score,x.tested?"Tested":"Fresh",x.zone_date];
+const cells=[a,TFN[x.tf],x.type,null,x.low,x.high,x.dist,x.price,x.price_date,x.score,x.tested?"Tested":"Fresh",x.zone_date];
 cells.forEach((v,i)=>{const td=document.createElement("td");
 if(i==3){const p=document.createElement("span");p.className="pill"+(x.status=="AT ZONE"?" at":"");p.textContent=x.status;td.appendChild(p);
 if(x.new){const n=document.createElement("span");n.className="pill new";n.style.marginLeft="6px";n.textContent="NEW";td.appendChild(n)}}
@@ -523,6 +524,21 @@ def run_scan():
         print(f"{min(i + CHUNK, len(symbols))}/{len(symbols)} done, {len(results)} ok, "
               f"{len(failed)} failed, {time.time() - t0:.0f}s")
         time.sleep(1.0)
+    newest = max((r["last_date"] for r in results), default=None)
+    stale = [r["sym"] for r in results if r["last_date"] < newest]
+    if stale:                                         # Yahoo sometimes lags a day on some tickers
+        print(f"Re-fetching {len(stale)} symbols whose last bar is older than {newest.date()}")
+        fixed = {}
+        for i in range(0, len(stale), 20):
+            fixed.update(download_chunk(stale[i:i + 20]))
+            time.sleep(2.0)
+        for s_, raw in fixed.items():
+            try:
+                r = analyze(s_, raw, now)
+            except Exception:                         # noqa: BLE001
+                continue
+            if r and r["last_date"] > next(x["last_date"] for x in results if x["sym"] == s_):
+                results = [x for x in results if x["sym"] != s_] + [r]
     if len(failed) > 0.25 * len(symbols) or not results:
         print(f"WARNING: {len(failed)} of {len(symbols)} symbols failed to download "
               "(Yahoo may be rate-limiting). Results may be incomplete.")
@@ -544,26 +560,33 @@ def run_scan():
 
 
 def dump(sym, tf):
-    """Print every zone for one stock so it can be compared with the TradingView chart."""
+    """Print candles and every zone for one stock, with and without dividend adjustment,
+    so it can be compared with the TradingView chart."""
     import yfinance as yf
     now = dt.datetime.now(IST)
-    raw = yf.download(sym + ".NS", period=HISTORY, interval="1d", auto_adjust=True, progress=False)
-    if isinstance(raw.columns, pd.MultiIndex):
-        raw.columns = raw.columns.get_level_values(0)
-    df = clean(raw)
-    bars, ph, pl = to_timeframe(df, tf, now)
-    a = {k: bars[k].to_numpy(dtype=float) for k in ("Open", "High", "Low", "Close", "Volume")}
-    cfg = TF[tf]
-    zs = detect_zones(a["Open"], a["High"], a["Low"], a["Close"], a["Volume"], cfg["ema"], cfg["warm"])
-    last = len(bars) - 1
-    evaluate(zs, a["High"], a["Low"], last)
-    print(f"{sym} {TF_NAMES[tf]}  last close {df['Close'].iloc[-1]:.2f}  ({len(bars)} closed bars)")
-    print(f"{'Type':7}{'Zone date':12}{'Low':>10}{'High':>10}{'Score':>6}  Status")
-    for z in zs:
-        status = ("Broken " + str(bars.index[z.broken_at].date())) if z.broken_at <= last else \
-                 ("Evicted" if z.evicted_at != INF else ("Tested" if z.touch is not None else "Fresh"))
-        print(f"{'Demand' if z.demand else 'Supply':7}{str(bars.index[z.t].date()):12}"
-              f"{z.bot:10.2f}{z.top:10.2f}{z.score:6d}  {status}  {z.result or ''}")
+    for adjust in (True, False):
+        raw = yf.download(sym + ".NS", period=HISTORY, interval="1d", auto_adjust=adjust, progress=False)
+        if isinstance(raw.columns, pd.MultiIndex):
+            raw.columns = raw.columns.get_level_values(0)
+        df = clean(raw)
+        bars, ph, pl = to_timeframe(df, tf, now)
+        a = {k: bars[k].to_numpy(dtype=float) for k in ("Open", "High", "Low", "Close", "Volume")}
+        cfg = TF[tf]
+        zs = detect_zones(a["Open"], a["High"], a["Low"], a["Close"], a["Volume"], cfg["ema"], cfg["warm"])
+        last = len(bars) - 1
+        evaluate(zs, a["High"], a["Low"], last)
+        print("=" * 78)
+        print(f"{sym} {TF_NAMES[tf]} | {'DIVIDEND-ADJUSTED' if adjust else 'UNADJUSTED (split-adjusted only)'}")
+        print(f"last daily bar {df.index[-1].date()} close {df['Close'].iloc[-1]:.2f}; {len(bars)} closed {tf} bars"
+              + (f"; open candle so far H {ph:.2f} L {pl:.2f}" if ph is not None else ""))
+        print("Last 8 closed candles:")
+        print(bars[["Open", "High", "Low", "Close"]].tail(8).round(2).to_string())
+        print(f"{'Type':7}{'Zone date':12}{'Low':>10}{'High':>10}{'Score':>6}  Status")
+        for z in zs:
+            status = ("Broken " + str(bars.index[z.broken_at].date())) if z.broken_at <= last else \
+                     ("Evicted" if z.evicted_at != INF else ("Tested" if z.touch is not None else "Fresh"))
+            print(f"{'Demand' if z.demand else 'Supply':7}{str(bars.index[z.t].date()):12}"
+                  f"{z.bot:10.2f}{z.top:10.2f}{z.score:6d}  {status}  {z.result or ''}")
 
 
 if __name__ == "__main__":
