@@ -123,6 +123,7 @@ PFS,D,Demand,AT ZONE,False,22.78,23.79,0.0,23.76,85,True,2023-08-08,2026-12-18,h
 VENTIVE,D,Supply,AT ZONE,False,516.3,534.0,0.0,522.3,57,True,2026-12-15,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AVENTIVE
 PASUPTAC,D,Demand,AT ZONE,False,60.1,62.73,0.0,60.61,69,True,2026-09-02,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3APASUPTAC
 NSIL,D,Demand,AT ZONE,False,4557.75,4951.95,0.0,4782.0,71,True,2024-10-15,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ANSIL
+SINGERIND,D,Demand,AT ZONE,False,74.6,76.69,0.0,75.35,89,True,2026-10-16,2026-12-21,https://in.tradingview.com/chart/?symbol=NSE%3ASINGERIND
 MOLDTECH,D,Demand,AT ZONE,False,72.8,77.27,0.0,73.48,74,True,2026-08-05,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AMOLDTECH
 RITCO,D,Demand,AT ZONE,False,212.01,225.51,0.0,221.55,85,True,2026-05-07,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARITCO
 ASIANHOTNR,D,Demand,AT ZONE,False,292.0,312.05,0.0,304.1,47,True,2026-08-28,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AASIANHOTNR
@@ -206,7 +207,6 @@ TORNTPOWER,D,Demand,NEAR,False,1070.61,1154.24,0.72,1162.6,66,True,2024-03-19,20
 ASIANENE,D,Demand,NEAR,False,277.05,287.37,0.72,289.45,68,True,2026-05-14,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AASIANENE
 GANESHHOU,D,Supply,NEAR,False,617.5,638.4,0.74,612.95,69,True,2026-12-15,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGANESHHOU
 ASHIKAG,D,Demand,NEAR,False,386.0,399.95,0.76,403.0,80,True,2026-12-03,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AASHIKAG
-SINGERIND,D,Demand,NEAR,False,74.6,76.69,0.76,77.28,89,True,2026-10-16,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASINGERIND
 OFSS,D,Supply,NEAR,False,9450.0,9660.0,0.77,9378.0,70,True,2026-12-16,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AOFSS
 ALKYLAMINE,D,Demand,NEAR,False,1437.29,1483.43,0.77,1494.9,70,True,2026-04-23,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AALKYLAMINE
 HTMEDIA,D,Supply,NEAR,False,24.32,26.9,0.79,24.13,64,True,2026-09-15,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AHTMEDIA
@@ -416,8 +416,8 @@ MANAPPURAM,W,Demand,AT ZONE,False,247.43,265.32,0.0,255.0,70,True,2025-09-05,202
 PATANJALI,W,Demand,AT ZONE,False,283.4,312.07,0.0,311.4,75,True,2022-04-29,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3APATANJALI
 FORTIS,W,Supply,AT ZONE,False,886.0,918.4,0.0,909.55,70,True,2026-09-25,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AFORTIS
 RECLTD,W,Demand,AT ZONE,False,283.98,298.22,0.0,286.5,83,True,2023-12-01,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARECLTD
-CAMS,W,Supply,AT ZONE,False,745.52,824.24,0.0,745.9,51,True,2026-09-11,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ACAMS
 GESHIP,W,Demand,AT ZONE,False,1395.5,1550.6,0.0,1545.0,63,True,2026-12-04,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGESHIP
+CAMS,W,Supply,AT ZONE,False,745.52,824.24,0.0,745.9,51,True,2026-09-11,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ACAMS
 SAGILITY,W,Demand,AT ZONE,False,41.63,43.52,0.0,43.05,61,True,2026-08-28,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASAGILITY
 PRESTIGE,W,Demand,AT ZONE,False,1571.7,1680.0,0.0,1659.7,71,True,2026-11-27,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3APRESTIGE
 RAYMOND,W,Demand,AT ZONE,False,1046.0,1198.7,0.0,1125.1,64,True,2026-11-27,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARAYMOND
@@ -751,8 +751,8 @@ SCI,W,Supply,FAR,True,244.88,256.4,19.76,204.47,82,False,2026-12-18,2026-12-18,h
 HLEGLAS,W,Demand,FAR,True,377.95,410.05,22.53,529.3,77,False,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AHLEGLAS
 SETL,W,Demand,FAR,True,391.0,415.7,24.67,551.85,90,False,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASETL
 WIPRO,M,Supply,AT ZONE,False,185.52,210.58,0.0,186.8,66,True,2026-06-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AWIPRO
-ONGC,M,Demand,AT ZONE,False,214.83,233.9,0.0,217.0,74,True,2026-01-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AONGC
 INDUSINDBK,M,Supply,AT ZONE,False,957.05,1096.82,0.0,1015.45,80,True,2025-03-28,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AINDUSINDBK
+ONGC,M,Demand,AT ZONE,False,214.83,233.9,0.0,217.0,74,True,2026-01-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AONGC
 LTM,M,Supply,AT ZONE,False,4037.84,4693.12,0.0,4161.2,65,True,2026-06-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ALTM
 UJJIVANSFB,M,Demand,AT ZONE,False,50.0,54.63,0.0,51.91,82,True,2026-01-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AUJJIVANSFB
 M&MFIN,M,Demand,AT ZONE,False,225.44,269.24,0.0,263.65,58,True,2025-10-31,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AM%26MFIN
@@ -791,7 +791,7 @@ KNRCON,M,Demand,AT ZONE,False,89.53,105.43,0.0,97.76,71,True,2019-03-28,2026-12-
 MANGLMCEM,M,Demand,AT ZONE,False,814.84,948.87,0.0,923.95,71,True,2026-08-31,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AMANGLMCEM
 GLOBUSSPR,M,Demand,AT ZONE,False,661.0,756.11,0.0,678.1,72,True,2024-07-31,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGLOBUSSPR
 TVSHLTD,M,Demand,AT ZONE,False,10759.52,12682.81,0.0,11716.0,70,True,2025-10-31,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ATVSHLTD
-SPLPETRO,M,Demand,AT ZONE,False,523.73,695.67,0.0,672.0,75,True,2025-06-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASPLPETRO
+SPLPETRO,M,Demand,AT ZONE,False,523.74,695.67,0.0,672.0,75,True,2025-06-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASPLPETRO
 CENTURYPLY,M,Demand,AT ZONE,False,591.71,685.3,0.0,618.6,67,True,2023-12-29,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ACENTURYPLY
 VISHNU,M,Demand,AT ZONE,False,470.97,547.14,0.0,523.6,59,True,2026-04-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AVISHNU
 RELAXO,M,Demand,AT ZONE,False,217.99,265.79,0.0,258.45,61,True,2017-11-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARELAXO
@@ -954,7 +954,7 @@ BATAINDIA,Q,Demand,AT ZONE,False,579.3,666.98,0.0,600.4,70,True,2018-06-29,2026-
 RHIM,Q,Demand,AT ZONE,False,315.85,358.2,0.0,343.7,87,True,2022-03-31,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARHIM
 GAEL,Q,Demand,AT ZONE,False,121.99,137.74,0.0,135.31,68,True,2026-06-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGAEL
 NOCIL,Q,Demand,AT ZONE,False,123.53,134.75,0.0,132.73,69,True,2021-03-31,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ANOCIL
-RCF,Q,Demand,AT ZONE,False,99.2,119.19,0.0,100.87,76,True,2023-12-29,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARCF
+RCF,Q,Demand,AT ZONE,False,99.2,119.19,0.0,100.87,77,True,2023-12-29,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARCF
 GANECOS,Q,Demand,AT ZONE,False,790.97,919.62,0.0,828.6,80,True,2023-06-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGANECOS
 BASF,Q,Demand,AT ZONE,False,2830.66,3293.6,0.0,2994.2,87,True,2024-06-28,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ABASF
 NILKAMAL,Q,Supply,AT ZONE,False,1643.56,2038.07,0.0,1744.6,59,True,2025-03-28,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ANILKAMAL
@@ -985,7 +985,7 @@ DHAMPURSUG,Q,Demand,NEAR,False,112.45,173.86,3.0,179.25,80,True,2021-06-30,2026-
 IOB,Q,Demand,NEAR,False,15.25,28.35,3.41,29.35,66,True,2022-12-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AIOB
 ANDHRAPAP,Q,Demand,NEAR,False,51.62,56.26,4.12,58.67,81,False,2022-09-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AANDHRAPAP
 ATULAUTO,Q,Demand,NEAR,False,322.83,345.38,4.42,361.35,86,False,2023-09-29,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AATULAUTO
-HAVELLS,Q,Demand,NEAR,False,927.53,1025.37,4.44,1073.0,85,True,2021-09-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AHAVELLS
+HAVELLS,Q,Demand,NEAR,False,927.53,1025.38,4.44,1073.0,85,True,2021-09-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AHAVELLS
 UPL,Q,Demand,NEAR,False,375.4,477.95,4.82,502.15,75,True,2021-03-31,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AUPL
 STARCEMENT,Q,Demand,NEAR,False,138.19,150.86,4.98,158.77,66,False,2023-12-29,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASTARCEMENT
 TIRUMALCHM,Q,Demand,NEAR,False,78.39,97.65,5.58,103.42,78,False,2021-06-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ATIRUMALCHM
