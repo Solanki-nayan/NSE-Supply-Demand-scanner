@@ -1,12 +1,12 @@
 symbol,tf,side,pattern,formation,grade,score,entry,stop,target,rrr,sr,vol,dow,ind,zone,rsi,signal_date,price_date,link
 NTPC,D,Buy,Bullish marubozu,Triple bottom,A,5,322.55,317.75,334.8,2.55,True,True,True,False,True,52.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ANTPC
-GMRAIRPORT,D,Buy,Bullish harami,Triple bottom,A,5,93.9,91.95,98.43,2.32,True,True,True,False,False,41.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGMRAIRPORT
 ABB,W,Sell,Shooting star,Triple top,A,5,7507.5,7808.0,6104.63,4.67,True,True,True,False,False,59.4,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AABB
 BAYERCROP,M,Buy,Bullish harami,Triple bottom,A,5,3445.0,3145.53,3930.4,1.62,True,True,True,False,False,35.9,2026-11-30,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ABAYERCROP
 GOCLCORP,D,Sell,Bearish marubozu,Double top,B,5,302.7,312.0,266.81,3.86,True,False,True,True,False,32.8,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGOCLCORP
 IDFCFIRSTB,D,Sell,Bearish marubozu,Double top,B,5,81.47,82.68,78.58,2.39,True,False,True,True,False,45.4,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AIDFCFIRSTB
 WENDT,D,Buy,Bullish harami,Triple bottom,B,5,6634.5,6584.0,6725.05,1.79,True,False,True,True,False,30.3,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AWENDT
 PRUDENT,D,Sell,Bearish engulfing,Triple top,B,4,2949.8,2988.0,2762.14,4.91,True,False,True,False,False,57.8,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3APRUDENT
+GMRAIRPORT,D,Buy,Bullish harami,Triple bottom,B,4,93.9,91.95,98.43,2.32,True,False,True,False,False,41.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGMRAIRPORT
 KAYA,W,Sell,Bearish marubozu,Double top,B,5,289.05,300.0,268.77,1.85,True,False,True,True,False,45.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AKAYA
 PTC,W,Buy,Hammer,Triple bottom,B,4,133.88,130.3,144.98,3.1,True,False,True,False,False,39.6,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3APTC
 ZYDUSWELL,W,Buy,Bullish harami,,B,3,433.75,421.0,490.05,4.42,True,False,False,False,True,37.9,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AZYDUSWELL
@@ -18,7 +18,6 @@ STARHEALTH,D,Buy,Flag breakout,,C,5,628.4,599.05,646.0,0.6,True,True,True,True,F
 JINDALSTEL,D,Sell,Bearish marubozu,Double top,C,5,1099.3,1121.0,1087.19,0.56,True,True,True,True,False,45.6,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AJINDALSTEL
 GANESHCP,D,Sell,Bearish marubozu,,C,5,158.16,161.52,157.15,0.3,True,True,True,True,False,31.6,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGANESHCP
 AXISBANK,D,Sell,Bearish marubozu,Double top,C,5,1405.4,1436.0,1397.86,0.25,True,True,True,True,False,51.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AAXISBANK
-ASHOKLEY,D,Sell,Bearish marubozu,Double top,C,5,146.57,148.88,146.1,0.21,True,True,True,True,False,39.4,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AASHOKLEY
 HYUNDAI,D,Sell,Bearish marubozu,Triple top,C,5,1876.0,1905.0,,,True,True,True,True,False,33.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AHYUNDAI
 INDUSTOWER,D,Sell,Bearish marubozu,Double top,C,5,368.7,378.5,,,True,True,True,True,True,39.1,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AINDUSTOWER
 CANFINHOME,D,Sell,Bearish marubozu,Double top,C,5,740.4,756.85,,,True,True,True,True,False,39.9,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ACANFINHOME
@@ -29,7 +28,6 @@ GLENMARK,D,Sell,Bearish harami,,C,4,3246.5,3309.0,2308.57,15.01,False,True,False
 BBTC,D,Buy,Bullish harami,Double bottom,C,4,1229.2,1204.2,1556.42,13.09,False,True,True,False,False,38.2,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ABBTC
 VALIANTLAB,D,Buy,Bullish harami,,C,4,80.03,75.49,130.26,11.06,False,True,False,True,False,33.0,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AVALIANTLAB
 FIRSTCRY,D,Buy,Bullish engulfing,Triple bottom,C,4,160.47,155.0,206.68,8.45,False,True,True,False,False,44.3,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AFIRSTCRY
-ICICIBANK,D,Sell,Bearish marubozu,,C,4,1636.3,1659.5,1460.41,7.58,False,True,False,True,False,54.1,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AICICIBANK
 JMA,D,Sell,Bearish marubozu,Double top,C,4,107.7,109.99,91.69,6.99,False,False,True,True,False,58.5,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AJMA
 RELAXO,D,Buy,Bullish harami,,C,4,258.45,250.65,310.49,6.67,False,True,False,True,False,40.6,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ARELAXO
 IRB,D,Buy,Bullish engulfing,Double bottom,C,4,16.13,15.64,19.12,6.1,False,True,True,False,True,39.9,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AIRB
@@ -41,6 +39,7 @@ UGROCAP,D,Buy,Flag breakout,,C,4,81.04,77.41,83.81,0.76,False,True,True,True,Fal
 BMWVENTLTD,D,Buy,Bullish engulfing,Triple bottom,C,4,59.63,56.13,61.82,0.62,True,True,True,False,False,45.3,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ABMWVENTLTD
 SYRMA,D,Buy,Flag breakout,,C,4,1708.5,1587.0,1740.0,0.26,False,True,True,True,False,63.0,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASYRMA
 GAEL,D,Buy,Bullish engulfing,Double bottom,C,4,135.31,126.7,137.52,0.26,False,True,True,True,True,43.9,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AGAEL
+ASHOKLEY,D,Sell,Bearish marubozu,Double top,C,4,146.57,148.88,146.1,0.21,True,False,True,True,False,39.4,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AASHOKLEY
 AVALON,D,Buy,Flag breakout,,C,4,2230.3,2075.5,2241.8,0.07,False,True,True,True,False,60.3,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AAVALON
 BAJFINANCE,D,Buy,Bullish marubozu,Triple bottom,C,4,1088.0,1065.9,,,True,True,True,False,False,53.0,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ABAJFINANCE
 CGPOWER,D,Sell,Bearish marubozu,,C,4,802.0,821.0,,,True,True,True,False,False,48.1,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ACGPOWER
@@ -63,6 +62,7 @@ CHAMBLFERT,D,Buy,Bullish harami,,C,3,338.8,336.1,395.92,21.15,False,True,False,F
 SAILIFE,D,Sell,Dark cloud cover,,C,3,2112.3,2184.0,943.77,16.3,False,False,False,True,False,72.8,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASAILIFE
 PILANIINVS,D,Buy,Bullish harami,Double bottom,C,3,3972.7,3954.0,4151.33,9.55,False,False,True,False,False,44.0,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3APILANIINVS
 KCPSUGIND,D,Buy,Bullish harami,Triple bottom,C,3,25.41,25.1,27.76,7.59,False,False,True,False,False,40.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AKCPSUGIND
+ICICIBANK,D,Sell,Bearish marubozu,,C,3,1636.3,1659.5,1460.41,7.58,False,False,False,True,False,54.1,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AICICIBANK
 SONACOMS,D,Sell,Bearish marubozu,,C,3,984.2,1006.95,840.33,6.32,False,False,False,True,False,61.3,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASONACOMS
 INDIASHLTR,D,Buy,Bullish engulfing,,C,3,576.95,564.5,642.34,5.25,False,True,False,False,False,35.1,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AINDIASHLTR
 COCHINSHIP,D,Buy,Hammer,Double bottom,C,3,1094.5,1076.0,1186.36,4.97,False,False,True,False,True,36.8,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ACOCHINSHIP
@@ -92,7 +92,6 @@ MIIL,D,Sell,Bearish harami,,C,3,793.35,822.45,,,False,True,False,True,False,72.8
 MANIKA,D,Buy,Bullish harami,Double bottom,C,3,45.14,42.9,,,False,True,True,False,False,47.4,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AMANIKA
 TPLPLASTEH,D,Buy,Bullish engulfing,,C,3,79.09,75.84,,,True,False,True,False,False,52.8,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ATPLPLASTEH
 SCPL,D,Buy,Flag breakout,,C,3,789.85,725.0,,,False,True,True,False,True,74.6,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASCPL
-AGASTYAEN,D,Sell,Bearish marubozu,,C,3,38.36,39.92,,,False,True,True,False,False,31.7,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AAGASTYAEN
 SHIVAUM,D,Buy,Bullish marubozu,Double bottom,C,3,554.5,544.95,,,False,True,True,False,False,57.5,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASHIVAUM
 SWISSMLTRY,D,Sell,Bearish marubozu,,C,3,11.83,12.25,,,False,True,True,False,False,36.1,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3ASWISSMLTRY
 VISHAL,D,Sell,Bearish marubozu,,C,3,15.41,15.9,,,False,False,True,True,False,36.8,2026-12-18,2026-12-18,https://in.tradingview.com/chart/?symbol=NSE%3AVISHAL
