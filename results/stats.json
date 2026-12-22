@@ -3,68 +3,68 @@
   {
    "tf": "D",
    "type": "Demand",
-   "trades": 64549,
-   "wins": 22408,
+   "trades": 64469,
+   "wins": 22380,
    "win_rate": 34.7,
    "avg_r": 0.04
   },
   {
    "tf": "D",
    "type": "Supply",
-   "trades": 51772,
-   "wins": 16099,
+   "trades": 51677,
+   "wins": 16066,
    "win_rate": 31.1,
    "avg_r": -0.07
   },
   {
    "tf": "M",
    "type": "Demand",
-   "trades": 3182,
-   "wins": 1308,
+   "trades": 3173,
+   "wins": 1303,
    "win_rate": 41.1,
    "avg_r": 0.23
   },
   {
    "tf": "M",
    "type": "Supply",
-   "trades": 827,
-   "wins": 153,
+   "trades": 832,
+   "wins": 154,
    "win_rate": 18.5,
    "avg_r": -0.44
   },
   {
    "tf": "Q",
    "type": "Demand",
-   "trades": 817,
-   "wins": 346,
-   "win_rate": 42.4,
+   "trades": 816,
+   "wins": 345,
+   "win_rate": 42.3,
    "avg_r": 0.27
   },
   {
    "tf": "Q",
    "type": "Supply",
-   "trades": 247,
+   "trades": 246,
    "wins": 10,
-   "win_rate": 4.0,
+   "win_rate": 4.1,
    "avg_r": -0.88
   },
   {
    "tf": "W",
    "type": "Demand",
-   "trades": 17148,
-   "wins": 6655,
-   "win_rate": 38.8,
-   "avg_r": 0.16
+   "trades": 17118,
+   "wins": 6661,
+   "win_rate": 38.9,
+   "avg_r": 0.17
   },
   {
    "tf": "W",
    "type": "Supply",
-   "trades": 8437,
-   "wins": 2477,
+   "trades": 8427,
+   "wins": 2474,
    "win_rate": 29.4,
    "avg_r": -0.12
   }
  ],
  "universe": 2000,
- "price_date": "2026-12-21"
+ "price_date": "2026-12-22"
 }
